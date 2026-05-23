@@ -1,7 +1,7 @@
 #include <iostream>
 #include <vector>
 using namespace std;
-int binary_search(vector<int> ans, int tar,int st,int end){
+int binary_search(vector<int>& ans, int tar,int st,int end){
 while(st<=end){
      int mid =st+(end-st)/2;
     if(tar<ans[mid]){
