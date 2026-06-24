@@ -30,6 +30,6 @@ using namespace std;
     }
     int main(){
         vector<int> ans={3,4,5,6,0,1,2};
-        int tar=3;
+        int tar=6;
         cout<<search(ans,tar);
     }
