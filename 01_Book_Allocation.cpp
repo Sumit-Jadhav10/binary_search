@@ -45,8 +45,8 @@ int AllocationBooks(vector<int> &nums,int n,int m){
     return ans;
 }
 int main(){
-    vector<int> nums={1,3,5,2};
-    int books=nums.size(),student=4;
+    vector<int> nums={1,3,5,7,2};
+    int books=nums.size(),student=3;
     cout<<AllocationBooks(nums,books,student);
     return 0;
 }
